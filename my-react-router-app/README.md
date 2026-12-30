@@ -170,3 +170,8 @@ app/
 - **No Guest Cart Merging**: Because the API exposes cart endpoints only for authenticated users, unauthenticated browsing redirects to sign-in for cart/wishlist mutations. A future enhancement could stage guest items in `localStorage` and sync them on login.
 - **No Automated Test Suite Yet**: Core type-safety (`typecheck`) and production bundling (`build`) are verified. Adding Vitest + React Testing Library unit tests for the Axios single-flight refresh queue and Playwright E2E tests for the checkout flow would be the top next step.
 - **Live Price Updates**: Price and stock freshness are refreshed on window focus, cart visits, and quote generation rather than over WebSockets.
+
+
+
+
+testttt
